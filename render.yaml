@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shadils-downloader
+    runtime: node
+    buildCommand: npm install && pip3 install yt-dlp || pip install yt-dlp
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 20.0.0
